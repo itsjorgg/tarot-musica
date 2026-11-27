@@ -24,9 +24,10 @@ Proyecto interactivo 3D basado en el género de reggeaton mexicano.
  - teclado: play y pause del track con la barra de espacio.
 
 - Assests
- - mixer 3d, interior de carro (modelo 3d)
- - texto en 3d
- - textura glow. granulado, señal de distorsión
- - botones en 3d para play, pause, volumen
- - tracks de reggeaton. (aprox 5)
- - SFX; al hacer click en los botones y al iniciar la mixer/radio.
+
+  - mixer 3d, interior de carro (modelo 3d)
+  - texto en 3d
+  - textura glow. granulado, señal de distorsión
+  - botones en 3d para play, pause, volumen
+  - tracks de reggeaton. (aprox 5)
+  - SFX; al hacer click en los botones y al iniciar la mixer/radio.
